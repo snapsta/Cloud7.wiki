@@ -33,6 +33,12 @@
 
 13) As a professional athlete I would like to have a feature in which I can create folders of photos in my profile.
 
-14) I would also love to have a feature where I can chose to like or save someone else's photo. 
+14) I would also love to have a feature where I can chose to like or save someone else's photo.
+
+## Leonardo Da'Parsons
+
+15)  I would love to have a feature where I can have a short biography about myself
+
+16) In addition to this 
 
 
