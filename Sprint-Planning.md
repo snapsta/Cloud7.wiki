@@ -18,5 +18,15 @@
 7)As a 25 year old woman, I want a cool logo, so that I am intrigued to go to the site and stay there
 
 8)As a 25 year old woman, I want to see all of my posts and information in a centralized area, so that I can see my activity
- 
+
+## Jeff Bezos
+9) as a 55 year old man, I deem it crucial that this particular site contains customization for my biography and personal information. 
+
+10) Besides from this I would love for there to be a feature to make my account private so only my friends can utilize it. 
+
+## Gabriella De La Font-E'Strada
+11) I would like to be able to message my friends privately and publicly. 
+
+12) In addition to this it would be pretty cool to send pictures directly to friends with privacy. 
+
 
