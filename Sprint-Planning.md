@@ -29,4 +29,10 @@
 
 12) In addition to this it would be pretty cool to send pictures directly to friends with privacy. 
 
+## Alex Debrincat
+
+13) As a professional athlete I would like to have a feature in which I can create folders of photos in my profile.
+
+14) I would also love to have a feature where I can chose to like or save someone else's photo. 
+
 
