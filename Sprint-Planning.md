@@ -39,6 +39,6 @@
 
 15)  I would love to have a feature where I can have a short biography about myself
 
-16) In addition to this 
+16) In addition to this I would like a night mode feature where the page gets darker. 
 
 
