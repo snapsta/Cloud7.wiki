@@ -1,5 +1,4 @@
-![](https://postimg.cc/hhfn1jxN)
-
+![](https://i.postimg.cc/pVBdx5dV/IMG-0855.jpg)
 
 
 ## OBJECTIVES
