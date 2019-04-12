@@ -1,5 +1,4 @@
-![](https://i.postimg.cc/pVBdx5dV/IMG-0855.jpg)
-
+![](https://i.postimg.cc/cL3yxPc7/IMG-1452.jpg)
 
 ## OBJECTIVES
 1) Update Logo
