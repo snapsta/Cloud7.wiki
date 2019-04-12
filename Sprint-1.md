@@ -8,5 +8,5 @@
 ## Accomplishments
 
 1) Logo was updated (COLE)
-2) MyPage was created (ANDREW)
+2) MyPage was created (COLE)
 3) The WIKI was created (ANDREW)
