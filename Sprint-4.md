@@ -9,4 +9,5 @@
 ## Completed
 
 1) rework format of posting (Gajer) 
-2) Ability to post images (Cole) 
+2) Redesign Website (Gajer) 
+3) Reworked night mode (Cole) 
