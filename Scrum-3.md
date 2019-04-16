@@ -12,4 +12,4 @@
 
 1) Update all Sprint reviews (Gajer
 2) fix sign in / sign out function (Cole) 
-3) Work on tweet style (ID= "mytweets")
+3) Work on tweet style (Gajer)
