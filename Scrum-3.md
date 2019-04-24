@@ -2,7 +2,7 @@
 
 ## Objectives
 
-1) Change Icons to circles 
+1) Change User avatars to circles images
 2) Update Sprint reviews
 3) fix sign in / sign out function
 4) Add icons to tweets
@@ -10,6 +10,8 @@
 
 ## Completed
 
-1) Update all Sprint reviews (Gajer
+1) Update all Sprint reviews (Gajer)
 2) fix sign in / sign out function (Cole) 
-3) Work on tweet style (Gajer)
+3) Tweet style improved (Gajer)
+4) Progress made on 'User Icons on tweets' (incomplete) (Cole)
+5) User avatar symbols changed to circle images (Cole)
