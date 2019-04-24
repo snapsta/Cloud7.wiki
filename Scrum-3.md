@@ -15,3 +15,9 @@
 3) Tweet style improved (Gajer)
 4) Progress made on 'User Icons on tweets' (incomplete) (Cole)
 5) User avatar symbols changed to circle images (Cole)
+
+## Blocking Issues
+Cole is currently working on adding user avatars to each post, though has faced issues is making progress.
+
+## Future Planning
+Goals for the next scrum are to work on adding posting images, adding user icons to tweets and continuing to work on aesthetics.
