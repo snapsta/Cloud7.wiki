@@ -9,3 +9,4 @@
 ## Completed
 1) Change color Scheme (Gajer) 
 2) Night Mode / Day mode (Cole) 
+3) Sign in and Sign out buttons added to nave bar (Cole)
