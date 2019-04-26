@@ -7,7 +7,7 @@
 ## Completed
 1)Ability to post images completed (Cole)
 2)User avatars included in a users post (Cole)
-3) Wiki Updated (Gajer)
+3)Wiki Updated (Gajer)
 
 ## Blocking Issues
 Issues that are currently facing the group are adding additions to MyPage, while working with limited time, as well as struggling with the addition of adding a users own posts to their MyPage.
