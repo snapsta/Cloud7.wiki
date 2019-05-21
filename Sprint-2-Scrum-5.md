@@ -6,6 +6,7 @@
 3) Rework the NAV bar (Andrew) 
 4) Finish up the news page (Andrew) 
 5) Upload News.html code to the wiki (Andrew) 
+6) Add a "What's trending page." (Andrew) 
 
 
 ## Completed
@@ -14,3 +15,4 @@
 3) New progress on the like feature (Cole) 
 4) Finish up news page and added night mode feature to it (Andrew / Cole)
 5) Upload News.html code to the wiki (Andrew) 
+6) Added a "What's Trending" Page (Andrew)
