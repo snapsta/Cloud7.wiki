@@ -1,1 +1,1 @@
-![Burndown Chart](https://postimg.cc/kVztnYn2)
+![](https://postimg.cc/kVztnYn2)
